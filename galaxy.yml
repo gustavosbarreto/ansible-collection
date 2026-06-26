@@ -1,0 +1,15 @@
+namespace: shellhub
+name: cloud
+version: 1.0.0
+readme: README.md
+authors:
+  - ShellHub
+description: ShellHub integrations for Ansible (dynamic inventory of ShellHub devices).
+license:
+  - Apache-2.0
+tags:
+  - shellhub
+  - ssh
+  - inventory
+  - cloud
+repository: https://github.com/shellhub-io/ansible-collection
