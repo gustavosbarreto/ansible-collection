@@ -16,7 +16,7 @@ options:
   plugin:
     description: Token that ensures this is a source file for this plugin.
     required: true
-    choices: ['shellhub.cloud.devices']
+    choices: ['shellhub.core.devices']
   api_url:
     description: ShellHub server URL.
     type: str
@@ -55,7 +55,7 @@ options:
 
 EXAMPLES = r"""
 # shellhub.yml — an inventory source file
-plugin: shellhub.cloud.devices
+plugin: shellhub.core.devices
 api_url: https://cloud.shellhub.io
 ssh_user: root
 ssh_key: ~/.ssh/id_ed25519
@@ -77,7 +77,7 @@ from ansible.plugins.inventory import BaseInventoryPlugin, Constructable, Cachea
 
 
 class InventoryModule(BaseInventoryPlugin, Constructable, Cacheable):
-    NAME = "shellhub.cloud.devices"
+    NAME = "shellhub.core.devices"
 
     def verify_file(self, path):
         if super().verify_file(path):

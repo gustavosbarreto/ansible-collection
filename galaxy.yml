@@ -1,5 +1,5 @@
 namespace: shellhub
-name: cloud
+name: core
 version: 1.0.0
 readme: README.md
 authors:
@@ -11,5 +11,5 @@ tags:
   - shellhub
   - ssh
   - inventory
-  - cloud
+  - devops
 repository: https://github.com/shellhub-io/ansible-collection

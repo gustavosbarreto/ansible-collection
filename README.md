@@ -1,4 +1,4 @@
-# ShellHub Ansible Collection (`shellhub.cloud`)
+# ShellHub Ansible Collection (`shellhub.core`)
 
 Manage your [ShellHub](https://shellhub.io)-connected machines with Ansible.
 
@@ -11,16 +11,16 @@ them like any other SSH host.
 ## Install
 
 ```bash
-ansible-galaxy collection install shellhub.cloud
+ansible-galaxy collection install shellhub.core
 ```
 
-## Inventory plugin: `shellhub.cloud.devices`
+## Inventory plugin: `shellhub.core.devices`
 
 Create an inventory source file whose name ends in `shellhub.yml`:
 
 ```yaml
 # inventory.shellhub.yml
-plugin: shellhub.cloud.devices
+plugin: shellhub.core.devices
 api_url: https://cloud.shellhub.io   # your server, for self-hosted
 ssh_user: root
 ssh_key: ~/.ssh/id_ed25519           # private key registered in ShellHub
